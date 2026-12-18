@@ -5,6 +5,9 @@
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/lmysticreal-art/wifi-router-confesses-v2-line/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 
 One deterministic Python program that writes a single Wi-Fi router confession line.
+The confession turns on a 2:13 a.m. search about whether the router listens.
+It answers at the movie climax and saves the worst verdict for Dad's history.
+No bedtime lecture, no episode tally: just leverage, timing, and a deadpan threat.
 
 ## Run it
 

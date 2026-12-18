@@ -1,4 +1,11 @@
-"""Write one Wi-Fi router confession to /output/entry.txt."""
+"""Write one Wi-Fi router confession to /output/entry.txt.
+
+The router in this line is not broken; it is keeping receipts.
+It watched a 2:13 a.m. search ask whether it was listening,
+and it chose the movie climax to answer for the whole house.
+Dad gets the final verdict because his history is the leverage.
+One sentence, deadpan, no bedtime moral and no episode count.
+"""
 
 import os
 
